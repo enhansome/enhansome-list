@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-27T21:42:24.178Z",
+    "last_updated": "2026-11-28T20:38:18.116Z",
     "original_repository_info": {
       "archived": false,
       "description": "Cybersecurity oriented awesome list",
@@ -9,7 +9,7 @@
       "id": 489449257,
       "language": null,
       "license": "CC-BY-SA-4.0",
-      "last_commit": "2026-11-27T19:42:11Z",
+      "last_commit": "2026-11-28T11:54:19Z",
       "open_issues": 9,
       "owner": "0xor0ne",
       "repo": "awesome-list",
@@ -22,7 +22,7 @@
         "reverse-engineering"
       ]
     },
-    "original_repository_sha": "6f77170e33cceaa8b63391b69adf3176d87e15fd",
+    "original_repository_sha": "1041eece39e0546de41df6e4b9ccb7cc84a9d679",
     "enhanced_repository": "enhansome/enhansome-list",
     "enhanced_repository_description": null,
     "title": "Awesome Cybersecurity List with stars"

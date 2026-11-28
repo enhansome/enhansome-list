@@ -63,6 +63,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 * ["Exploiting CVE-2024-1065 via the Page Cache"][1315]
 * ["Exploiting MediaTek's Download Agent"][1232]
 * ["FatGid: A four-byte type, an eight-byte stride, one root shell"][1318]
+* ["FirmReBugger: A Benchmark Framework for Monolithic Firmware Fuzzers"][1339]
 * ["Fit for Detection: Hunting U-Boot Vulnerabilities at Scale"][1334]
 * ["From DDS Packets to Robot Shells: Two RCEs in Unitree Robots (CVE-2026-27509 & CVE-2026-27510)"][1245]
 * ["From KernelSnitch to Practical msg\_msg/pipe\_buffer Heap KASLR Leaks"][1279]
@@ -97,6 +98,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 * ["Out-of-Cancel: A Vulnerability Class Rooted in Workqueue Cancellation APIs"][1301]
 * ["Page-level UAF exploitation"][1268]
 * ["PageJack in Action: CVE-2022-0995 exploit"][1270]
+* ["Patterns for Building Cybersecurity Evals"][1338]
 * ["Practical Android Software Protection in the Wild - An Appetizer"][1325]
 * ["Privilege Escalation via a Page Use-After-Free in Qualcomm's AI Accelerator Linux Kernel Driver"][1323]
 * ["Pwning Supercomputers - A 20yo vulnerability in Munge"][1255]
@@ -4190,6 +4192,10 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 
 [1337]: https://runiclabs.io/research/qnap-architecture/
 
+[1338]: https://eugeneyan.com/writing/cybersecurity-evals
+
+[1339]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_duong.pdf
+
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
